@@ -8,13 +8,13 @@
 
 Para esse post, vou usar uma forma mais resumida do form. Então, vamos usar as seguintes tags : 
 
--<form>,<label>,<input>,<textarea> e <button> 
+form, label, input, textarea e button 
 
--Todo formulário começa com <form> 
+-Todo formulário começa com form 
 
 <form action="/pagina-processa-dados-do-form" method="post"> 
  
-	 </form> 
+</form> 
 
  
 OBS: ele trabalha com muitos atributos, mas é uma boa prática caso não precise de todos, 
